@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T07:45:55.792Z",
+  "generatedAt": "2026-12-28T18:38:05.293Z",
   "source": "Open-Meteo · curated candidate stations",
   "isSample": false,
   "thermalShock": {
-    "deltaC": 92.8,
-    "deltaF": 167,
+    "deltaC": 80.1,
+    "deltaF": 144.2,
     "hotRef": "abs-hot",
     "coldRef": "abs-cold"
   },
@@ -15,12 +15,12 @@
       "kind": "heat",
       "title": "Absolute Highest",
       "subtitle": "Hottest point on Earth",
-      "value": 42,
+      "value": 29.9,
       "unit": "°C",
-      "display": "42.0°C",
-      "displayImp": "107.6°F",
-      "context": "107.6°F",
-      "contextImp": "42.0°C",
+      "display": "29.9°C",
+      "displayImp": "85.8°F",
+      "context": "85.8°F",
+      "contextImp": "29.9°C",
       "location": {
         "name": "Marble Bar",
         "region": "Western Australia",
@@ -29,7 +29,7 @@
         "lat": -21.18,
         "lon": 119.74
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
@@ -38,49 +38,49 @@
           "region": "Western Australia",
           "country": "Australia",
           "cc": "AU",
-          "value": 42,
-          "display": "42.0°C",
-          "displayImp": "107.6°F"
+          "value": 29.9,
+          "display": "29.9°C",
+          "displayImp": "85.8°F"
         },
         {
           "rank": 2,
+          "name": "Niamey",
+          "region": "Niamey",
+          "country": "Niger",
+          "cc": "NE",
+          "value": 29.7,
+          "display": "29.7°C",
+          "displayImp": "85.5°F"
+        },
+        {
+          "rank": 3,
           "name": "Birdsville",
           "region": "Queensland",
           "country": "Australia",
           "cc": "AU",
-          "value": 41.6,
-          "display": "41.6°C",
-          "displayImp": "106.9°F"
-        },
-        {
-          "rank": 3,
-          "name": "Jakarta",
-          "region": "Jakarta",
-          "country": "Indonesia",
-          "cc": "ID",
-          "value": 31.2,
-          "display": "31.2°C",
-          "displayImp": "88.2°F"
+          "value": 29.3,
+          "display": "29.3°C",
+          "displayImp": "84.7°F"
         },
         {
           "rank": 4,
-          "name": "Yangon",
-          "region": "Yangon",
-          "country": "Myanmar",
-          "cc": "MM",
-          "value": 30.4,
-          "display": "30.4°C",
-          "displayImp": "86.7°F"
+          "name": "Arica",
+          "region": "Arica y Parinacota",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 28.7,
+          "display": "28.7°C",
+          "displayImp": "83.7°F"
         },
         {
           "rank": 5,
-          "name": "Manila",
-          "region": "Metro Manila",
-          "country": "Philippines",
-          "cc": "PH",
-          "value": 30.3,
-          "display": "30.3°C",
-          "displayImp": "86.5°F"
+          "name": "Iquique",
+          "region": "Tarapacá",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 28.7,
+          "display": "28.7°C",
+          "displayImp": "83.7°F"
         }
       ]
     },
@@ -90,42 +90,42 @@
       "kind": "cold",
       "title": "Absolute Lowest",
       "subtitle": "Coldest point on Earth",
-      "value": -50.8,
+      "value": -50.2,
       "unit": "°C",
-      "display": "-50.8°C",
-      "displayImp": "-59.4°F",
-      "context": "-59.4°F",
-      "contextImp": "-50.8°C",
+      "display": "-50.2°C",
+      "displayImp": "-58.4°F",
+      "context": "-58.4°F",
+      "contextImp": "-50.2°C",
       "location": {
-        "name": "Oymyakon",
+        "name": "Verkhoyansk",
         "region": "Sakha Republic",
         "country": "Russia",
         "cc": "RU",
-        "lat": 63.46,
-        "lon": 142.79
+        "lat": 67.55,
+        "lon": 133.39
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
-          "name": "Oymyakon",
-          "region": "Sakha Republic",
-          "country": "Russia",
-          "cc": "RU",
-          "value": -50.8,
-          "display": "-50.8°C",
-          "displayImp": "-59.4°F"
-        },
-        {
-          "rank": 2,
           "name": "Verkhoyansk",
           "region": "Sakha Republic",
           "country": "Russia",
           "cc": "RU",
-          "value": -48.5,
-          "display": "-48.5°C",
-          "displayImp": "-55.3°F"
+          "value": -50.2,
+          "display": "-50.2°C",
+          "displayImp": "-58.4°F"
+        },
+        {
+          "rank": 2,
+          "name": "Oymyakon",
+          "region": "Sakha Republic",
+          "country": "Russia",
+          "cc": "RU",
+          "value": -49.7,
+          "display": "-49.7°C",
+          "displayImp": "-57.5°F"
         },
         {
           "rank": 3,
@@ -133,9 +133,9 @@
           "region": "Sakha Republic",
           "country": "Russia",
           "cc": "RU",
-          "value": -38.4,
-          "display": "-38.4°C",
-          "displayImp": "-37.1°F"
+          "value": -42.1,
+          "display": "-42.1°C",
+          "displayImp": "-43.8°F"
         },
         {
           "rank": 4,
@@ -143,19 +143,19 @@
           "region": "Krasnoyarsk Krai",
           "country": "Russia",
           "cc": "RU",
-          "value": -26.3,
-          "display": "-26.3°C",
-          "displayImp": "-15.3°F"
+          "value": -27.4,
+          "display": "-27.4°C",
+          "displayImp": "-17.3°F"
         },
         {
           "rank": 5,
-          "name": "Harbin",
-          "region": "Heilongjiang",
-          "country": "China",
-          "cc": "CN",
-          "value": -16.5,
-          "display": "-16.5°C",
-          "displayImp": "2.3°F"
+          "name": "Ulaanbaatar",
+          "region": "Ulaanbaatar",
+          "country": "Mongolia",
+          "cc": "MN",
+          "value": -18.8,
+          "display": "-18.8°C",
+          "displayImp": "-1.8°F"
         }
       ]
     },
@@ -165,42 +165,42 @@
       "kind": "feels",
       "title": "Most Dangerous Heat",
       "subtitle": "Highest feels-like temperature",
-      "value": 41.3,
+      "value": 33.2,
       "unit": "°C",
-      "display": "41.3°C",
-      "displayImp": "106.3°F",
-      "context": "Feels like · 106°F",
-      "contextImp": "Feels like · 41°C",
+      "display": "33.2°C",
+      "displayImp": "91.8°F",
+      "context": "Feels like · 92°F",
+      "contextImp": "Feels like · 33°C",
       "location": {
-        "name": "Marble Bar",
-        "region": "Western Australia",
-        "country": "Australia",
-        "cc": "AU",
-        "lat": -21.18,
-        "lon": 119.74
+        "name": "Iquique",
+        "region": "Tarapacá",
+        "country": "Chile",
+        "cc": "CL",
+        "lat": -20.21,
+        "lon": -70.15
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
+          "name": "Iquique",
+          "region": "Tarapacá",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 33.2,
+          "display": "33.2°C",
+          "displayImp": "91.8°F"
+        },
+        {
+          "rank": 2,
           "name": "Marble Bar",
           "region": "Western Australia",
           "country": "Australia",
           "cc": "AU",
-          "value": 41.3,
-          "display": "41.3°C",
-          "displayImp": "106.3°F"
-        },
-        {
-          "rank": 2,
-          "name": "Birdsville",
-          "region": "Queensland",
-          "country": "Australia",
-          "cc": "AU",
-          "value": 37.3,
-          "display": "37.3°C",
-          "displayImp": "99.1°F"
+          "value": 33,
+          "display": "33.0°C",
+          "displayImp": "91.4°F"
         },
         {
           "rank": 3,
@@ -208,29 +208,29 @@
           "region": "West Sumatra",
           "country": "Indonesia",
           "cc": "ID",
-          "value": 36.3,
-          "display": "36.3°C",
-          "displayImp": "97.3°F"
+          "value": 32.4,
+          "display": "32.4°C",
+          "displayImp": "90.3°F"
         },
         {
           "rank": 4,
-          "name": "Jakarta",
-          "region": "Jakarta",
-          "country": "Indonesia",
-          "cc": "ID",
-          "value": 36.1,
-          "display": "36.1°C",
-          "displayImp": "97.0°F"
+          "name": "Lima",
+          "region": "Lima",
+          "country": "Peru",
+          "cc": "PE",
+          "value": 31.4,
+          "display": "31.4°C",
+          "displayImp": "88.5°F"
         },
         {
           "rank": 5,
-          "name": "Manila",
-          "region": "Metro Manila",
-          "country": "Philippines",
-          "cc": "PH",
-          "value": 33.7,
-          "display": "33.7°C",
-          "displayImp": "92.7°F"
+          "name": "Arica",
+          "region": "Arica y Parinacota",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 31.2,
+          "display": "31.2°C",
+          "displayImp": "88.2°F"
         }
       ]
     },
@@ -240,72 +240,72 @@
       "kind": "heat",
       "title": "Hottest Major City",
       "subtitle": "Urban area over 1M people",
-      "value": 31.2,
+      "value": 29.7,
       "unit": "°C",
-      "display": "31.2°C",
-      "displayImp": "88.2°F",
-      "context": "Pop. 10.5M",
-      "contextImp": "Pop. 10.5M",
+      "display": "29.7°C",
+      "displayImp": "85.5°F",
+      "context": "Pop. 1.3M",
+      "contextImp": "Pop. 1.3M",
       "location": {
-        "name": "Jakarta",
-        "region": "Jakarta",
-        "country": "Indonesia",
-        "cc": "ID",
-        "lat": -6.21,
-        "lon": 106.85
+        "name": "Niamey",
+        "region": "Niamey",
+        "country": "Niger",
+        "cc": "NE",
+        "lat": 13.51,
+        "lon": 2.11
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
+          "name": "Niamey",
+          "region": "Niamey",
+          "country": "Niger",
+          "cc": "NE",
+          "value": 29.7,
+          "display": "29.7°C",
+          "displayImp": "85.5°F"
+        },
+        {
+          "rank": 2,
+          "name": "Khartoum",
+          "region": "Khartoum",
+          "country": "Sudan",
+          "cc": "SD",
+          "value": 28.3,
+          "display": "28.3°C",
+          "displayImp": "82.9°F"
+        },
+        {
+          "rank": 3,
+          "name": "Lima",
+          "region": "Lima",
+          "country": "Peru",
+          "cc": "PE",
+          "value": 28.3,
+          "display": "28.3°C",
+          "displayImp": "82.9°F"
+        },
+        {
+          "rank": 4,
           "name": "Jakarta",
           "region": "Jakarta",
           "country": "Indonesia",
           "cc": "ID",
-          "value": 31.2,
-          "display": "31.2°C",
-          "displayImp": "88.2°F"
+          "value": 26.2,
+          "display": "26.2°C",
+          "displayImp": "79.2°F"
         },
         {
-          "rank": 2,
-          "name": "Yangon",
-          "region": "Yangon",
-          "country": "Myanmar",
-          "cc": "MM",
-          "value": 30.4,
-          "display": "30.4°C",
-          "displayImp": "86.7°F"
-        },
-        {
-          "rank": 3,
+          "rank": 5,
           "name": "Manila",
           "region": "Metro Manila",
           "country": "Philippines",
           "cc": "PH",
-          "value": 30.3,
-          "display": "30.3°C",
-          "displayImp": "86.5°F"
-        },
-        {
-          "rank": 4,
-          "name": "Mecca",
-          "region": "Makkah",
-          "country": "Saudi Arabia",
-          "cc": "SA",
-          "value": 28.1,
-          "display": "28.1°C",
-          "displayImp": "82.6°F"
-        },
-        {
-          "rank": 5,
-          "name": "Mumbai",
-          "region": "Maharashtra",
-          "country": "India",
-          "cc": "IN",
-          "value": 28,
-          "display": "28.0°C",
-          "displayImp": "82.4°F"
+          "value": 25.7,
+          "display": "25.7°C",
+          "displayImp": "78.3°F"
         }
       ]
     },
@@ -315,72 +315,72 @@
       "kind": "cold",
       "title": "Coldest Major City",
       "subtitle": "Urban area over 1M people",
-      "value": -16.5,
+      "value": -18.8,
       "unit": "°C",
-      "display": "-16.5°C",
-      "displayImp": "2.3°F",
-      "context": "Pop. 10.0M",
-      "contextImp": "Pop. 10.0M",
+      "display": "-18.8°C",
+      "displayImp": "-1.8°F",
+      "context": "Pop. 1.6M",
+      "contextImp": "Pop. 1.6M",
       "location": {
-        "name": "Harbin",
-        "region": "Heilongjiang",
-        "country": "China",
-        "cc": "CN",
-        "lat": 45.8,
-        "lon": 126.53
+        "name": "Ulaanbaatar",
+        "region": "Ulaanbaatar",
+        "country": "Mongolia",
+        "cc": "MN",
+        "lat": 47.89,
+        "lon": 106.91
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
-          "name": "Harbin",
-          "region": "Heilongjiang",
-          "country": "China",
-          "cc": "CN",
-          "value": -16.5,
-          "display": "-16.5°C",
-          "displayImp": "2.3°F"
-        },
-        {
-          "rank": 2,
           "name": "Ulaanbaatar",
           "region": "Ulaanbaatar",
           "country": "Mongolia",
           "cc": "MN",
-          "value": -15,
-          "display": "-15.0°C",
-          "displayImp": "5.0°F"
+          "value": -18.8,
+          "display": "-18.8°C",
+          "displayImp": "-1.8°F"
+        },
+        {
+          "rank": 2,
+          "name": "Harbin",
+          "region": "Heilongjiang",
+          "country": "China",
+          "cc": "CN",
+          "value": -16.1,
+          "display": "-16.1°C",
+          "displayImp": "3.0°F"
         },
         {
           "rank": 3,
-          "name": "Moscow",
-          "region": "Moscow",
-          "country": "Russia",
-          "cc": "RU",
-          "value": -2.3,
-          "display": "-2.3°C",
-          "displayImp": "27.9°F"
-        },
-        {
-          "rank": 4,
           "name": "Beijing",
           "region": "Beijing",
           "country": "China",
           "cc": "CN",
-          "value": 1.7,
-          "display": "1.7°C",
-          "displayImp": "35.1°F"
+          "value": -5,
+          "display": "-5.0°C",
+          "displayImp": "23.0°F"
+        },
+        {
+          "rank": 4,
+          "name": "Moscow",
+          "region": "Moscow",
+          "country": "Russia",
+          "cc": "RU",
+          "value": -2.2,
+          "display": "-2.2°C",
+          "displayImp": "28.0°F"
         },
         {
           "rank": 5,
-          "name": "Phoenix",
-          "region": "Arizona",
-          "country": "United States",
-          "cc": "US",
-          "value": 7.8,
-          "display": "7.8°C",
-          "displayImp": "46.0°F"
+          "name": "Lahore",
+          "region": "Punjab",
+          "country": "Pakistan",
+          "cc": "PK",
+          "value": 8.3,
+          "display": "8.3°C",
+          "displayImp": "46.9°F"
         }
       ]
     },
@@ -390,72 +390,72 @@
       "kind": "heat",
       "title": "Hottest vs Normal",
       "subtitle": "vs June average",
-      "value": 27.1,
+      "value": 17.7,
       "unit": "°C",
-      "display": "+27.1°C",
-      "displayImp": "+48.8°F",
-      "context": "42°C now · 15°C normal",
-      "contextImp": "107°F now · 58°F normal",
+      "display": "+17.7°C",
+      "displayImp": "+31.9°F",
+      "context": "25°C now · 7°C normal",
+      "contextImp": "76°F now · 44°F normal",
       "location": {
-        "name": "Birdsville",
-        "region": "Queensland",
-        "country": "Australia",
-        "cc": "AU",
-        "lat": -25.9,
-        "lon": 139.35
+        "name": "Comodoro Rivadavia",
+        "region": "Chubut",
+        "country": "Argentina",
+        "cc": "AR",
+        "lat": -45.86,
+        "lon": -67.5
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
-          "name": "Birdsville",
-          "region": "Queensland",
-          "country": "Australia",
-          "cc": "AU",
-          "value": 27.1,
-          "display": "+27.1°C",
-          "displayImp": "+48.8°F"
-        },
-        {
-          "rank": 2,
-          "name": "Marble Bar",
-          "region": "Western Australia",
-          "country": "Australia",
-          "cc": "AU",
-          "value": 22,
-          "display": "+22.0°C",
-          "displayImp": "+39.6°F"
-        },
-        {
-          "rank": 3,
           "name": "Comodoro Rivadavia",
           "region": "Chubut",
           "country": "Argentina",
           "cc": "AR",
-          "value": 9.8,
-          "display": "+9.8°C",
-          "displayImp": "+17.6°F"
+          "value": 17.7,
+          "display": "+17.7°C",
+          "displayImp": "+31.9°F"
+        },
+        {
+          "rank": 2,
+          "name": "Birdsville",
+          "region": "Queensland",
+          "country": "Australia",
+          "cc": "AU",
+          "value": 14.8,
+          "display": "+14.8°C",
+          "displayImp": "+26.6°F"
+        },
+        {
+          "rank": 3,
+          "name": "Bariloche",
+          "region": "Río Negro (Andes)",
+          "country": "Argentina",
+          "cc": "AR",
+          "value": 13.1,
+          "display": "+13.1°C",
+          "displayImp": "+23.6°F"
         },
         {
           "rank": 4,
-          "name": "Lima",
-          "region": "Lima",
-          "country": "Peru",
-          "cc": "PE",
-          "value": 8.4,
-          "display": "+8.4°C",
-          "displayImp": "+15.1°F"
+          "name": "Iquique",
+          "region": "Tarapacá",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 12.2,
+          "display": "+12.2°C",
+          "displayImp": "+22.0°F"
         },
         {
           "rank": 5,
-          "name": "Arica",
-          "region": "Arica y Parinacota",
+          "name": "Antofagasta",
+          "region": "Antofagasta",
           "country": "Chile",
           "cc": "CL",
-          "value": 7.8,
-          "display": "+7.8°C",
-          "displayImp": "+14.0°F"
+          "value": 12.1,
+          "display": "+12.1°C",
+          "displayImp": "+21.8°F"
         }
       ]
     },
@@ -465,12 +465,12 @@
       "kind": "cold",
       "title": "Coldest vs Normal",
       "subtitle": "vs June average",
-      "value": -65.6,
+      "value": -67.3,
       "unit": "°C",
-      "display": "-65.6°C",
-      "displayImp": "-118.1°F",
-      "context": "-48°C now · 17°C normal",
-      "contextImp": "-55°F now · 63°F normal",
+      "display": "-67.3°C",
+      "displayImp": "-121.1°F",
+      "context": "-50°C now · 17°C normal",
+      "contextImp": "-58°F now · 63°F normal",
       "location": {
         "name": "Verkhoyansk",
         "region": "Sakha Republic",
@@ -479,7 +479,7 @@
         "lat": 67.55,
         "lon": 133.39
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
@@ -488,9 +488,9 @@
           "region": "Sakha Republic",
           "country": "Russia",
           "cc": "RU",
-          "value": -65.6,
-          "display": "-65.6°C",
-          "displayImp": "-118.1°F"
+          "value": -67.3,
+          "display": "-67.3°C",
+          "displayImp": "-121.1°F"
         },
         {
           "rank": 2,
@@ -498,9 +498,9 @@
           "region": "Sakha Republic",
           "country": "Russia",
           "cc": "RU",
-          "value": -64.3,
-          "display": "-64.3°C",
-          "displayImp": "-115.7°F"
+          "value": -63.2,
+          "display": "-63.2°C",
+          "displayImp": "-113.8°F"
         },
         {
           "rank": 3,
@@ -508,9 +508,9 @@
           "region": "Sakha Republic",
           "country": "Russia",
           "cc": "RU",
-          "value": -56.4,
-          "display": "-56.4°C",
-          "displayImp": "-101.5°F"
+          "value": -60.1,
+          "display": "-60.1°C",
+          "displayImp": "-108.2°F"
         },
         {
           "rank": 4,
@@ -518,9 +518,9 @@
           "region": "Heilongjiang",
           "country": "China",
           "cc": "CN",
-          "value": -36.9,
-          "display": "-36.9°C",
-          "displayImp": "-66.4°F"
+          "value": -36.5,
+          "display": "-36.5°C",
+          "displayImp": "-65.7°F"
         },
         {
           "rank": 5,
@@ -528,9 +528,9 @@
           "region": "Ulaanbaatar",
           "country": "Mongolia",
           "cc": "MN",
-          "value": -31.4,
-          "display": "-31.4°C",
-          "displayImp": "-56.5°F"
+          "value": -35.2,
+          "display": "-35.2°C",
+          "displayImp": "-63.4°F"
         }
       ]
     },
@@ -540,10 +540,10 @@
       "kind": "humid",
       "title": "Most Saturated",
       "subtitle": "Highest dew point",
-      "value": 26.4,
+      "value": 25.1,
       "unit": "°C",
-      "display": "26°C",
-      "displayImp": "80°F",
+      "display": "25°C",
+      "displayImp": "77°F",
       "context": "Dew point",
       "contextImp": "Dew point",
       "location": {
@@ -554,7 +554,7 @@
         "lat": -0.95,
         "lon": 100.35
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
@@ -563,9 +563,9 @@
           "region": "West Sumatra",
           "country": "Indonesia",
           "cc": "ID",
-          "value": 26.4,
-          "display": "26°C",
-          "displayImp": "80°F"
+          "value": 25.1,
+          "display": "25°C",
+          "displayImp": "77°F"
         },
         {
           "rank": 2,
@@ -573,9 +573,9 @@
           "region": "Singapore",
           "country": "Singapore",
           "cc": "SG",
-          "value": 24.9,
-          "display": "25°C",
-          "displayImp": "77°F"
+          "value": 23.9,
+          "display": "24°C",
+          "displayImp": "75°F"
         },
         {
           "rank": 3,
@@ -583,29 +583,29 @@
           "region": "Jakarta",
           "country": "Indonesia",
           "cc": "ID",
-          "value": 24.6,
-          "display": "25°C",
-          "displayImp": "76°F"
+          "value": 23.9,
+          "display": "24°C",
+          "displayImp": "75°F"
         },
         {
           "rank": 4,
-          "name": "Arica",
-          "region": "Arica y Parinacota",
-          "country": "Chile",
-          "cc": "CL",
-          "value": 22.2,
-          "display": "22°C",
-          "displayImp": "72°F"
+          "name": "Manila",
+          "region": "Metro Manila",
+          "country": "Philippines",
+          "cc": "PH",
+          "value": 22.9,
+          "display": "23°C",
+          "displayImp": "73°F"
         },
         {
           "rank": 5,
-          "name": "Lima",
-          "region": "Lima",
-          "country": "Peru",
-          "cc": "PE",
-          "value": 22.1,
+          "name": "Marble Bar",
+          "region": "Western Australia",
+          "country": "Australia",
+          "cc": "AU",
+          "value": 21.8,
           "display": "22°C",
-          "displayImp": "72°F"
+          "displayImp": "71°F"
         }
       ]
     },
@@ -615,32 +615,32 @@
       "kind": "dry",
       "title": "Driest Air",
       "subtitle": "Lowest relative humidity",
-      "value": 5,
+      "value": 12,
       "unit": "%",
-      "display": "5%",
-      "displayImp": "5%",
+      "display": "12%",
+      "displayImp": "12%",
       "context": "Relative humidity",
       "contextImp": "Relative humidity",
       "location": {
-        "name": "Birdsville",
-        "region": "Queensland",
-        "country": "Australia",
-        "cc": "AU",
-        "lat": -25.9,
-        "lon": 139.35
+        "name": "Phoenix",
+        "region": "Arizona",
+        "country": "United States",
+        "cc": "US",
+        "lat": 33.45,
+        "lon": -112.07
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
-          "name": "Birdsville",
-          "region": "Queensland",
-          "country": "Australia",
-          "cc": "AU",
-          "value": 5,
-          "display": "5%",
-          "displayImp": "5%"
+          "name": "Phoenix",
+          "region": "Arizona",
+          "country": "United States",
+          "cc": "US",
+          "value": 12,
+          "display": "12%",
+          "displayImp": "12%"
         },
         {
           "rank": 2,
@@ -648,39 +648,39 @@
           "region": "Balochistan",
           "country": "Pakistan",
           "cc": "PK",
-          "value": 8,
-          "display": "8%",
-          "displayImp": "8%"
+          "value": 13,
+          "display": "13%",
+          "displayImp": "13%"
         },
         {
           "rank": 3,
-          "name": "Nawabshah",
-          "region": "Sindh",
-          "country": "Pakistan",
-          "cc": "PK",
-          "value": 15,
-          "display": "15%",
-          "displayImp": "15%"
-        },
-        {
-          "rank": 4,
-          "name": "Jacobabad",
-          "region": "Sindh",
-          "country": "Pakistan",
-          "cc": "PK",
+          "name": "Birdsville",
+          "region": "Queensland",
+          "country": "Australia",
+          "cc": "AU",
           "value": 16,
           "display": "16%",
           "displayImp": "16%"
         },
         {
+          "rank": 4,
+          "name": "Timbuktu",
+          "region": "Tombouctou",
+          "country": "Mali",
+          "cc": "ML",
+          "value": 17,
+          "display": "17%",
+          "displayImp": "17%"
+        },
+        {
           "rank": 5,
-          "name": "Marble Bar",
-          "region": "Western Australia",
-          "country": "Australia",
-          "cc": "AU",
-          "value": 19,
-          "display": "19%",
-          "displayImp": "19%"
+          "name": "Niamey",
+          "region": "Niamey",
+          "country": "Niger",
+          "cc": "NE",
+          "value": 18,
+          "display": "18%",
+          "displayImp": "18%"
         }
       ]
     },
@@ -690,10 +690,10 @@
       "kind": "precip",
       "title": "Heaviest Rainfall",
       "subtitle": "Accumulated last hour",
-      "value": 0.95,
+      "value": 0.48,
       "unit": "mm",
-      "display": "0.9 mm",
-      "displayImp": "0.04 in",
+      "display": "0.5 mm",
+      "displayImp": "0.02 in",
       "context": "Rainfall · last hour",
       "contextImp": "Rainfall · last hour",
       "location": {
@@ -704,7 +704,7 @@
         "lat": 69.65,
         "lon": 18.96
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
@@ -713,18 +713,18 @@
           "region": "Troms",
           "country": "Norway",
           "cc": "NO",
-          "value": 0.95,
-          "display": "0.9 mm",
-          "displayImp": "0.04 in"
+          "value": 0.48,
+          "display": "0.5 mm",
+          "displayImp": "0.02 in"
         },
         {
           "rank": 2,
-          "name": "Singapore",
-          "region": "Singapore",
-          "country": "Singapore",
-          "cc": "SG",
-          "value": 0.18,
-          "display": "0.2 mm",
+          "name": "Wellington",
+          "region": "Wellington",
+          "country": "New Zealand",
+          "cc": "NZ",
+          "value": 0.3,
+          "display": "0.3 mm",
           "displayImp": "0.01 in"
         },
         {
@@ -733,27 +733,27 @@
           "region": "Ladakh",
           "country": "India",
           "cc": "IN",
-          "value": 0.13,
+          "value": 0.1,
           "display": "0.1 mm",
-          "displayImp": "0.01 in"
+          "displayImp": "0.00 in"
         },
         {
           "rank": 4,
-          "name": "Padang",
-          "region": "West Sumatra",
-          "country": "Indonesia",
-          "cc": "ID",
+          "name": "Coyhaique",
+          "region": "Aysén",
+          "country": "Chile",
+          "cc": "CL",
           "value": 0.1,
           "display": "0.1 mm",
           "displayImp": "0.00 in"
         },
         {
           "rank": 5,
-          "name": "La Rinconada",
-          "region": "Puno",
-          "country": "Peru",
-          "cc": "PE",
-          "value": 0.05,
+          "name": "Punta Arenas",
+          "region": "Magallanes",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 0.1,
           "display": "0.1 mm",
           "displayImp": "0.00 in"
         }
@@ -765,10 +765,10 @@
       "kind": "snow",
       "title": "Deepest Snowpack",
       "subtitle": "Most snow on the ground",
-      "value": 0.38,
+      "value": 0.37,
       "unit": "m",
-      "display": "0.38 m",
-      "displayImp": "1.25 ft",
+      "display": "0.37 m",
+      "displayImp": "1.21 ft",
       "context": "Snow & firn on the ground",
       "contextImp": "Snow & firn on the ground",
       "location": {
@@ -779,7 +779,7 @@
         "lat": 62.45,
         "lon": -114.37
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
@@ -788,9 +788,9 @@
           "region": "Northwest Territories",
           "country": "Canada",
           "cc": "CA",
-          "value": 0.38,
-          "display": "0.38 m",
-          "displayImp": "1.25 ft"
+          "value": 0.37,
+          "display": "0.37 m",
+          "displayImp": "1.21 ft"
         },
         {
           "rank": 2,
@@ -804,6 +804,16 @@
         },
         {
           "rank": 3,
+          "name": "Leh",
+          "region": "Ladakh",
+          "country": "India",
+          "cc": "IN",
+          "value": 0.32,
+          "display": "0.32 m",
+          "displayImp": "1.05 ft"
+        },
+        {
+          "rank": 4,
           "name": "Norilsk",
           "region": "Krasnoyarsk Krai",
           "country": "Russia",
@@ -813,7 +823,7 @@
           "displayImp": "0.98 ft"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "Verkhoyansk",
           "region": "Sakha Republic",
           "country": "Russia",
@@ -821,16 +831,6 @@
           "value": 0.27,
           "display": "0.27 m",
           "displayImp": "0.89 ft"
-        },
-        {
-          "rank": 5,
-          "name": "Leh",
-          "region": "Ladakh",
-          "country": "India",
-          "cc": "IN",
-          "value": 0.24,
-          "display": "0.24 m",
-          "displayImp": "0.79 ft"
         }
       ]
     },
@@ -840,72 +840,72 @@
       "kind": "wind",
       "title": "Strongest Wind",
       "subtitle": "Highest active gust",
-      "value": 90,
+      "value": 96.8,
       "unit": "km/h",
-      "display": "90 km/h",
-      "displayImp": "56 mph",
+      "display": "97 km/h",
+      "displayImp": "60 mph",
       "context": "Peak gust · last hour",
       "contextImp": "Peak gust · last hour",
       "location": {
-        "name": "Wellington",
-        "region": "Wellington",
-        "country": "New Zealand",
-        "cc": "NZ",
-        "lat": -41.29,
-        "lon": 174.78
+        "name": "Comodoro Rivadavia",
+        "region": "Chubut",
+        "country": "Argentina",
+        "cc": "AR",
+        "lat": -45.86,
+        "lon": -67.5
       },
-      "observedAt": "2026-12-28T07:45:00.000Z",
+      "observedAt": "2026-12-28T18:30:00.000Z",
       "source": "Open-Meteo",
       "ranking": [
         {
           "rank": 1,
-          "name": "Wellington",
-          "region": "Wellington",
-          "country": "New Zealand",
-          "cc": "NZ",
-          "value": 90,
-          "display": "90 km/h",
-          "displayImp": "56 mph"
-        },
-        {
-          "rank": 2,
           "name": "Comodoro Rivadavia",
           "region": "Chubut",
           "country": "Argentina",
           "cc": "AR",
-          "value": 82.4,
-          "display": "82 km/h",
-          "displayImp": "51 mph"
+          "value": 96.8,
+          "display": "97 km/h",
+          "displayImp": "60 mph"
         },
         {
-          "rank": 3,
-          "name": "Reykjavík",
-          "region": "Capital Region",
-          "country": "Iceland",
-          "cc": "IS",
-          "value": 81,
-          "display": "81 km/h",
-          "displayImp": "50 mph"
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "name": "Sarmiento",
           "region": "Chubut",
           "country": "Argentina",
           "cc": "AR",
-          "value": 65.9,
-          "display": "66 km/h",
-          "displayImp": "41 mph"
+          "value": 91.8,
+          "display": "92 km/h",
+          "displayImp": "57 mph"
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "name": "Coyhaique",
+          "region": "Aysén",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 77.8,
+          "display": "78 km/h",
+          "displayImp": "48 mph"
+        },
+        {
+          "rank": 4,
           "name": "Murmansk",
           "region": "Murmansk Oblast",
           "country": "Russia",
           "cc": "RU",
-          "value": 63.4,
-          "display": "63 km/h",
-          "displayImp": "39 mph"
+          "value": 69.1,
+          "display": "69 km/h",
+          "displayImp": "43 mph"
+        },
+        {
+          "rank": 5,
+          "name": "Punta Arenas",
+          "region": "Magallanes",
+          "country": "Chile",
+          "cc": "CL",
+          "value": 68.4,
+          "display": "68 km/h",
+          "displayImp": "43 mph"
         }
       ]
     },
@@ -915,69 +915,69 @@
       "kind": "clean",
       "title": "Cleanest Air",
       "subtitle": "Lowest air quality index",
-      "value": 8,
+      "value": 11,
       "unit": "AQI",
-      "display": "AQI 8",
-      "displayImp": "AQI 8",
+      "display": "AQI 11",
+      "displayImp": "AQI 11",
       "context": "Good · clean",
       "contextImp": "Good · clean",
       "location": {
-        "name": "El Alto",
-        "region": "La Paz",
-        "country": "Bolivia",
-        "cc": "BO",
-        "lat": -16.5,
-        "lon": -68.16
+        "name": "Queenstown",
+        "region": "Otago",
+        "country": "New Zealand",
+        "cc": "NZ",
+        "lat": -45.03,
+        "lon": 168.66
       },
-      "observedAt": "2026-12-28T07:00:00.000Z",
+      "observedAt": "2026-12-28T18:00:00.000Z",
       "source": "Open-Meteo AQ",
       "ranking": [
         {
           "rank": 1,
+          "name": "Queenstown",
+          "region": "Otago",
+          "country": "New Zealand",
+          "cc": "NZ",
+          "value": 11,
+          "display": "AQI 11",
+          "displayImp": "AQI 11"
+        },
+        {
+          "rank": 2,
           "name": "El Alto",
           "region": "La Paz",
           "country": "Bolivia",
           "cc": "BO",
-          "value": 8,
-          "display": "AQI 8",
-          "displayImp": "AQI 8"
+          "value": 12,
+          "display": "AQI 12",
+          "displayImp": "AQI 12"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "La Paz",
           "region": "La Paz",
           "country": "Bolivia",
           "cc": "BO",
-          "value": 8,
-          "display": "AQI 8",
-          "displayImp": "AQI 8"
+          "value": 12,
+          "display": "AQI 12",
+          "displayImp": "AQI 12"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "La Rinconada",
           "region": "Puno",
           "country": "Peru",
           "cc": "PE",
-          "value": 13,
-          "display": "AQI 13",
-          "displayImp": "AQI 13"
-        },
-        {
-          "rank": 4,
-          "name": "Coyhaique",
-          "region": "Aysén",
-          "country": "Chile",
-          "cc": "CL",
           "value": 14,
           "display": "AQI 14",
           "displayImp": "AQI 14"
         },
         {
           "rank": 5,
-          "name": "Bariloche",
-          "region": "Río Negro (Andes)",
-          "country": "Argentina",
-          "cc": "AR",
+          "name": "Coyhaique",
+          "region": "Aysén",
+          "country": "Chile",
+          "cc": "CL",
           "value": 14,
           "display": "AQI 14",
           "displayImp": "AQI 14"
@@ -990,10 +990,10 @@
       "kind": "hazard",
       "title": "Most Hazardous Air",
       "subtitle": "Highest air quality index",
-      "value": 2968,
+      "value": 3084,
       "unit": "AQI",
-      "display": "AQI 2968",
-      "displayImp": "AQI 2968",
+      "display": "AQI 3084",
+      "displayImp": "AQI 3084",
       "context": "Hazardous",
       "contextImp": "Hazardous",
       "location": {
@@ -1004,7 +1004,7 @@
         "lat": 24.71,
         "lon": 46.68
       },
-      "observedAt": "2026-12-28T07:00:00.000Z",
+      "observedAt": "2026-12-28T18:00:00.000Z",
       "source": "Open-Meteo AQ",
       "ranking": [
         {
@@ -1013,9 +1013,9 @@
           "region": "Riyadh",
           "country": "Saudi Arabia",
           "cc": "SA",
-          "value": 2968,
-          "display": "AQI 2968",
-          "displayImp": "AQI 2968"
+          "value": 3084,
+          "display": "AQI 3084",
+          "displayImp": "AQI 3084"
         },
         {
           "rank": 2,
@@ -1023,9 +1023,9 @@
           "region": "Tamanrasset",
           "country": "Algeria",
           "cc": "DZ",
-          "value": 726,
-          "display": "AQI 726",
-          "displayImp": "AQI 726"
+          "value": 475,
+          "display": "AQI 475",
+          "displayImp": "AQI 475"
         },
         {
           "rank": 3,
@@ -1033,9 +1033,9 @@
           "region": "Adrar",
           "country": "Algeria",
           "cc": "DZ",
-          "value": 571,
-          "display": "AQI 571",
-          "displayImp": "AQI 571"
+          "value": 395,
+          "display": "AQI 395",
+          "displayImp": "AQI 395"
         },
         {
           "rank": 4,
@@ -1043,97 +1043,97 @@
           "region": "Balochistan",
           "country": "Pakistan",
           "cc": "PK",
-          "value": 376,
-          "display": "AQI 376",
-          "displayImp": "AQI 376"
+          "value": 377,
+          "display": "AQI 377",
+          "displayImp": "AQI 377"
         },
         {
           "rank": 5,
-          "name": "Lahore",
-          "region": "Punjab",
-          "country": "Pakistan",
-          "cc": "PK",
-          "value": 226,
-          "display": "AQI 226",
-          "displayImp": "AQI 226"
+          "name": "Basra",
+          "region": "Basra",
+          "country": "Iraq",
+          "cc": "IQ",
+          "value": 247,
+          "display": "AQI 247",
+          "displayImp": "AQI 247"
         }
       ]
     }
   ],
   "sweetSpot": {
     "title": "Where to Be Right Now",
-    "display": "92",
-    "score": 92.2,
-    "context": "Feels 23°C · AQI 43 · 50% humidity · daytime",
+    "display": "89",
+    "score": 89.4,
+    "context": "Feels 22°C · AQI 25 · 63% humidity · daytime",
     "location": {
-      "name": "Da Lat",
+      "name": "Cuenca",
       "region": "",
-      "country": "Vietnam",
-      "cc": "VN",
-      "lat": 11.94,
-      "lon": 108.46
+      "country": "Ecuador",
+      "cc": "EC",
+      "lat": -2.9,
+      "lon": -79
     },
-    "observedAt": "2026-12-28T07:45:55.916Z",
+    "observedAt": "2026-12-28T18:38:05.458Z",
     "source": "Open-Meteo",
     "ranking": [
       {
         "rank": 1,
-        "name": "Da Lat",
-        "country": "Vietnam",
-        "cc": "VN",
-        "score": 92.2,
-        "display": "92",
-        "feels": 23,
-        "aqi": 43,
-        "humidity": 50,
+        "name": "Cuenca",
+        "country": "Ecuador",
+        "cc": "EC",
+        "score": 89.4,
+        "display": "89",
+        "feels": 22,
+        "aqi": 25,
+        "humidity": 63,
         "isDay": true
       },
       {
         "rank": 2,
-        "name": "Johannesburg",
-        "country": "South Africa",
-        "cc": "ZA",
-        "score": 82.2,
-        "display": "82",
-        "feels": 24,
-        "aqi": 57,
-        "humidity": 53,
+        "name": "Guatemala City",
+        "country": "Guatemala",
+        "cc": "GT",
+        "score": 88.4,
+        "display": "88",
+        "feels": 21,
+        "aqi": 33,
+        "humidity": 51,
         "isDay": true
       },
       {
         "rank": 3,
-        "name": "Nairobi",
-        "country": "Kenya",
-        "cc": "KE",
-        "score": 80.7,
-        "display": "81",
-        "feels": 23,
-        "aqi": 52,
-        "humidity": 67,
+        "name": "Quito",
+        "country": "Ecuador",
+        "cc": "EC",
+        "score": 82.6,
+        "display": "83",
+        "feels": 19,
+        "aqi": 51,
+        "humidity": 58,
         "isDay": true
       },
       {
         "rank": 4,
-        "name": "Addis Ababa",
-        "country": "Ethiopia",
-        "cc": "ET",
-        "score": 79.4,
-        "display": "79",
+        "name": "Auckland",
+        "country": "New Zealand",
+        "cc": "NZ",
+        "score": 80.7,
+        "display": "81",
         "feels": 20,
-        "aqi": 76,
-        "humidity": 29,
+        "aqi": 23,
+        "humidity": 85,
         "isDay": true
       },
       {
         "rank": 5,
-        "name": "Windhoek",
-        "country": "Namibia",
-        "cc": "NA",
-        "score": 79,
-        "display": "79",
-        "feels": 21,
-        "aqi": 37,
-        "humidity": 91,
+        "name": "Honolulu",
+        "country": "United States",
+        "cc": "US",
+        "score": 80.5,
+        "display": "81",
+        "feels": 23,
+        "aqi": 57,
+        "humidity": 63,
         "isDay": true
       }
     ]
